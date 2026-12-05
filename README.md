@@ -1,4 +1,7 @@
 # OoTMM PC
+Please don't use this its very experimental and unstable, a more stable and maintained version is here: https://github.com/OotMM-PC/OotMMReshipified
+
+
 This is not affiliated with the OoTMM project. It was simply a hobby project of mine, so support for future updates will have to be ported by me.
 
 A native PC implementation of [OoTMM](https://ootmm.com), the Ocarina of Time × Majora's Mask
